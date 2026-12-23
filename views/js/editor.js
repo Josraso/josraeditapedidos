@@ -271,7 +271,7 @@
   function pintarDescuentos() {
     var h = '<table class="table"><tbody>';
     E.descuentos.forEach(function (d, i) {
-      h += '<tr><td>' + entrada('descuentos.' + i + '.nombre', d.nombre, '', 'placeholder="Nombre"') + '</td><td style="width:110px">' + entrada('descuentos.' + i + '.valor', campo(d.valor, 2), 'jep-num') + '</td><td style="width:120px">'
+      h += '<tr><td>' + entrada('descuentos.' + i + '.nombre', d.nombre, '', 'placeholder="Nombre"') + '</td><td style="width:110px">' + entrada('descuentos.' + i + '.valor', campo(d.valor, 2), 'jep-num') + '</td><td style="width:165px">'
         + (d.id ? 'con imp.' : '<select class="form-control" data-c="descuentos.' + i + '.tipo"><option' + sel('e', d.tipo) + '>' + esc(D.iso) + '</option><option' + sel('p', d.tipo) + '>% de productos</option></select>')
         + '</td><td style="width:40px"><button type="button" class="btn btn-default btn-sm" data-a="quitar-descuento" data-i="' + i + '" title="Quitar"><i class="icon-trash"></i></button></td></tr>';
     });

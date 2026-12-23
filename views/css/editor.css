@@ -1,8 +1,16 @@
-#jep .form-control { height: 31px; }
-#jep textarea.form-control { height: auto; }
-#jep .jep-num { text-align: right; min-width: 70px; }
-#jep .jep-cant { width: 65px; min-width: 65px; }
+/* Alto y relleno propios: cada versión del panel trae los suyos y el texto salía cortado */
+#jep .form-control { box-sizing: border-box; height: auto; min-height: 38px; padding: 7px 10px; font-size: 14px; line-height: 1.5; }
+#jep select.form-control { height: 38px; padding: 0 28px 0 10px; line-height: 36px; text-overflow: ellipsis; }
+#jep .btn { white-space: nowrap; min-height: 38px; padding: 7px 14px; font-size: 14px; line-height: 1.5; }
+#jep .btn-sm { min-height: 32px; padding: 4px 10px; font-size: 13px; }
+#jep .input-group .btn { height: 38px; }
+#jep .jep-num { text-align: right; min-width: 90px; }
+#jep .jep-cant { width: 70px; min-width: 70px; }
 #jep .jep-lineas td { vertical-align: top; }
+#jep .jep-lineas select.form-control { min-width: 190px; }
+#jep [data-total] { white-space: nowrap; }
+#jep #jep-pagos td .form-control { min-width: 125px; }
+#jep #jep-pagos td .jep-num { min-width: 90px; }
 #jep .jep-nombre { min-width: 240px; }
 #jep .jep-extra { display: flex; gap: 5px; margin-top: 5px; }
 #jep .jep-ayuda { color: #6c868e; font-size: 12px; }
@@ -11,9 +19,9 @@
 #jep .jep-lista a { display: block; padding: 7px 10px; border-bottom: 1px solid #eee; cursor: pointer; }
 #jep .jep-lista a:hover { background: #ecf6fb; }
 #jep .jep-borrada td { opacity: .45; text-decoration: line-through; }
-#jep .jep-totales td { padding: 3px 0; }
+#jep .jep-totales td { padding: 1px 0; font-size: 13px; }
 #jep .jep-totales td + td { text-align: right; }
-#jep .jep-diferencia { font-size: 18px; }
+#jep .jep-totales .jep-diferencia td { font-size: 16px; }
 #jep .jep-linea-datos { margin-bottom: 10px; }
 #jep #jep-resumen { position: sticky; bottom: 0; z-index: 40; border-top: 3px solid #25b9d7; box-shadow: 0 -4px 12px rgba(0, 0, 0, .12); }
 #jep #jep-cambios { max-height: 130px; overflow: auto; margin: 0; padding-left: 18px; }

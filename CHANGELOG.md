@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.0.3 — 2026-12-23
+
+- Los desplegables y campos del editor ya no salen con el texto cortado.
+- La barra de totales ocupa menos alto.
+
 ## 1.0.2 — 2026-12-23
 
 - Corregido el error de base de datos «BIGINT UNSIGNED value is out of range» al abrir un pedido en tiendas con pocas ventas.
