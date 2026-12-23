@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{shop_name}</title></head>
+<body style="margin:0;padding:20px 10px;background:#f4f4f4;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#333">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center">
+<table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;text-align:left"><tr><td style="padding:25px">
+<p style="text-align:center;margin:0 0 20px"><a href="{shop_url}"><img src="{shop_logo}" alt="{shop_name}" style="max-width:250px;border:0"></a></p>
+<p>Hola {firstname} {lastname}:</p>
+<p>Hemos hecho cambios en tu pedido <strong>{order_name}</strong>. Queda así:</p>
+{mensaje_html}
+<table width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;margin:15px 0;border-top:1px solid #e5e5e5">{productos_html}</table>
+<table width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;margin:15px 0">{totales_html}</table>
+<p>Si algo no te cuadra, responde a este correo y lo vemos.</p>
+<p><a href="{shop_url}" style="color:#333">{shop_name}</a></p>
+</td></tr></table>
+</td></tr></table>
+</body>
+</html>

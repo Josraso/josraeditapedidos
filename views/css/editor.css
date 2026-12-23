@@ -1,0 +1,21 @@
+#jep .form-control { height: 31px; }
+#jep textarea.form-control { height: auto; }
+#jep .jep-num { text-align: right; min-width: 70px; }
+#jep .jep-cant { width: 65px; min-width: 65px; }
+#jep .jep-lineas td { vertical-align: top; }
+#jep .jep-nombre { min-width: 240px; }
+#jep .jep-extra { display: flex; gap: 5px; margin-top: 5px; }
+#jep .jep-ayuda { color: #6c868e; font-size: 12px; }
+#jep .jep-busca { position: relative; max-width: 620px; }
+#jep .jep-lista { position: absolute; z-index: 50; left: 0; right: 0; max-height: 320px; overflow: auto; background: #fff; border: 1px solid #bbcdd2; }
+#jep .jep-lista a { display: block; padding: 7px 10px; border-bottom: 1px solid #eee; cursor: pointer; }
+#jep .jep-lista a:hover { background: #ecf6fb; }
+#jep .jep-borrada td { opacity: .45; text-decoration: line-through; }
+#jep .jep-totales td { padding: 3px 0; }
+#jep .jep-totales td + td { text-align: right; }
+#jep .jep-diferencia { font-size: 18px; }
+#jep .jep-linea-datos { margin-bottom: 10px; }
+#jep #jep-resumen { position: sticky; bottom: 0; z-index: 40; border-top: 3px solid #25b9d7; box-shadow: 0 -4px 12px rgba(0, 0, 0, .12); }
+#jep #jep-cambios { max-height: 130px; overflow: auto; margin: 0; padding-left: 18px; }
+#jep .jep-texto { white-space: pre-line; }
+#jep fieldset[disabled] { opacity: .6; }

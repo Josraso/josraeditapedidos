@@ -1,0 +1,12 @@
+Hola {firstname} {lastname}:
+
+Hemos hecho cambios en tu pedido {order_name}. Queda así:
+
+{mensaje_txt}
+
+{productos_txt}
+{totales_txt}
+Si algo no te cuadra, responde a este correo y lo vemos.
+
+{shop_name}
+{shop_url}
