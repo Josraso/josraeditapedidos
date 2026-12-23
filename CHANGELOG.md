@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.0.2 — 2026-12-23
+
+- Corregido el error de base de datos «BIGINT UNSIGNED value is out of range» al abrir un pedido en tiendas con pocas ventas.
+
 ## 1.0.1 — 2026-12-23
 
 - Al pulsar «Modificar» o una fila del listado se abre el editor del módulo. En PrestaShop 1.7.7 y posteriores (también 8 y 9) llevaba a la ficha original del pedido.

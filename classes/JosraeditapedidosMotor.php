@@ -35,6 +35,10 @@ class JosraeditapedidosMotor
         $this->dec = 2;
         if (isset($this->moneda->precision)) {
             $this->dec = (int) $this->moneda->precision;
+            if ($this->dec > 3) {
+                // 6 es el valor por defecto de la columna: moneda sin decimales configurados
+                $this->dec = 2;
+            }
         } elseif (isset($this->moneda->decimals)) {
             $this->dec = (int) $this->moneda->decimals ? 2 : 0;
         }
@@ -223,7 +227,7 @@ class JosraeditapedidosMotor
                 SELECT GROUP_CONCAT(t.id_tax ORDER BY t.id_tax) AS ids, MAX(d.tax_computation_method) AS metodo, COUNT(*) AS n
                 FROM `' . _DB_PREFIX_ . 'order_detail_tax` t
                 INNER JOIN `' . _DB_PREFIX_ . 'order_detail` d ON d.id_order_detail = t.id_order_detail
-                WHERE t.id_order_detail > (SELECT MAX(id_order_detail) - 3000 FROM `' . _DB_PREFIX_ . 'order_detail`)
+                WHERE t.id_order_detail + 3000 > (SELECT MAX(id_order_detail) FROM `' . _DB_PREFIX_ . 'order_detail`)
                 GROUP BY t.id_order_detail HAVING n > 1
             ) x');
         foreach ($r as $f) {
