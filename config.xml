@@ -2,7 +2,7 @@
 <module>
     <name>josraeditapedidos</name>
     <displayName><![CDATA[Editar pedidos]]></displayName>
-    <version><![CDATA[1.0.0]]></version>
+    <version><![CDATA[1.0.1]]></version>
     <description><![CDATA[Busca y edita cualquier pedido desde una pantalla propia: productos, precios, impuestos, envío, pagos, direcciones y facturas.]]></description>
     <author><![CDATA[josra]]></author>
     <tab><![CDATA[administration]]></tab>

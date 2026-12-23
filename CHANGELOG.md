@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.0.1 — 2026-12-23
+
+- Al pulsar «Modificar» o una fila del listado se abre el editor del módulo. En PrestaShop 1.7.7 y posteriores (también 8 y 9) llevaba a la ficha original del pedido.
+
 ## 1.0.0 — 2026-12-23
 
 - Botón «Editar pedidos» en la barra superior que abre una pantalla propia con el listado y el editor. La lista y la ficha de pedidos de PrestaShop no se tocan.

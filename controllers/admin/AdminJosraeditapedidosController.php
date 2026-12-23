@@ -79,9 +79,22 @@ class AdminJosraeditapedidosController extends ModuleAdminController
         if ($this->action !== 'reset_filters') {
             $this->action = null;
         }
+        if (Tools::getIsset('updatejep') && $this->access('edit')) {
+            $this->display = 'edit';
+        }
         if ($this->display !== 'edit') {
             $this->display = null;
         }
+    }
+
+    /**
+     * Desde 1.7.7, en cualquier listado de la tabla «order» PrestaShop cambia los enlaces de
+     * editar por los de su propia ficha. Con otro nombre de tabla, llevan a este editor.
+     */
+    public function setHelperDisplay(Helper $helper)
+    {
+        parent::setHelperDisplay($helper);
+        $helper->table = 'jep';
     }
 
     public function postProcess()
@@ -141,7 +154,7 @@ class AdminJosraeditapedidosController extends ModuleAdminController
         $this->context->smarty->assign(array(
             'jep_id' => (int) Tools::getValue('id_order'),
             'jep_ajax' => $this->module->getUrlPantalla(array('ajax' => 1, 'action' => 'hacer')),
-            'jep_editar' => $this->module->getUrlPantalla(array('updateorder' => 1)),
+            'jep_editar' => $this->module->getUrlPantalla(array('updatejep' => 1)),
             'jep_base' => _MODULE_DIR_ . $this->module->name . '/views/',
             'jep_version' => $this->module->version,
         ));
